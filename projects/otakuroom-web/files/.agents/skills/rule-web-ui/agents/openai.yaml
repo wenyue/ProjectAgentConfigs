@@ -1,0 +1,7 @@
+interface:
+  display_name: "Web UI Rules"
+  short_description: "检查 Vue 界面的导航、本地化和阅读状态是否符合 Web 约定。"
+  icon_small: "./assets/rule.svg"
+  icon_large: "./assets/rule.svg"
+  brand_color: "#64748B"
+  default_prompt: "使用 $rule-web-ui，检查相册返回时的焦点和进度恢复逻辑。"

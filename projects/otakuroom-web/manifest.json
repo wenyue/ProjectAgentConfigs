@@ -1,0 +1,9 @@
+{
+  "directories": [
+    ".agents"
+  ],
+  "files": [
+    "AGENTS.md",
+    "AGENTS.zh-CN.md"
+  ]
+}

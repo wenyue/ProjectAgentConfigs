@@ -1,0 +1,7 @@
+interface:
+  display_name: "Web Account Rules"
+  short_description: "检查 Web 账户身份、购买授权、防重购和异常恢复。"
+  icon_small: "./assets/rule.svg"
+  icon_large: "./assets/rule.svg"
+  brand_color: "#64748B"
+  default_prompt: "使用 $rule-web-account，检查购买超时后是否仍能防止重复扣费。"

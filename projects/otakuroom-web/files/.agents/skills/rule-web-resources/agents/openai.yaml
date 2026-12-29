@@ -1,0 +1,7 @@
+interface:
+  display_name: "Web Resource Rules"
+  short_description: "核对 Web 资源获取、签名目录、协议和媒体处理的信任边界。"
+  icon_small: "./assets/rule.svg"
+  icon_large: "./assets/rule.svg"
+  brand_color: "#64748B"
+  default_prompt: "使用 $rule-web-resources，检查离线列表和视频读取是否仍受当前授权约束。"

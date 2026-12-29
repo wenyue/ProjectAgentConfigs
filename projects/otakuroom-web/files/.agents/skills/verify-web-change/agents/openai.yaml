@@ -1,0 +1,7 @@
+interface:
+  display_name: "Verify Web Change"
+  short_description: "为 Web 改动选择验证项目，并核对源码合并和 Pages 发布证据。"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#2563EB"
+  default_prompt: "使用 $verify-web-change，检查当前 Web 改动的验证范围及合并前仍缺少的证据。"

@@ -1,0 +1,8 @@
+{
+  "maintenance": {
+    "branch": "main",
+    "entryDirectory": "projects/otakuroom-web",
+    "mode": "repository",
+    "repository": "https://github.com/wenyue/projectagentconfigs"
+  }
+}
