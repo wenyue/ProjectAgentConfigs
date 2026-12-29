@@ -1,6 +1,9 @@
 {
   "directories": [
-    ".agents"
+    ".agents",
+    ".codex",
+    ".cursor",
+    "docs/agents"
   ],
   "files": [
     "AGENTS.md",

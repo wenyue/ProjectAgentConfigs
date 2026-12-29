@@ -8,6 +8,7 @@
 
 开始任务前，确保已获得下列每条规则的完整适用内容。上下文中的内容仍有效时可以复用。补读缺失的内容，包括上下文压缩后丢失的部分。有证据表明内容已变化时，重新读取受影响的部分。
 
+- `.agents/rules/constraints.md`
 - `.agents/rules/web-constraints.md`
 
 ## Web 技能
@@ -18,3 +19,17 @@
 - [资源](.agents/skills/rule-web-resources/SKILL.zh-CN.md)涵盖资源获取、签名目录、协议、缓存和媒体。
 - [账户](.agents/skills/rule-web-account/SKILL.zh-CN.md)涵盖身份、钱包、邀请、礼物、购买意愿、扣费失败、恢复和展示确认。
 - [验证改动](.agents/skills/verify-web-change/SKILL.zh-CN.md)指导编辑前选择检查项，以及测试、构建、PR 交付和发布核验。
+
+## Agent 技能
+
+### Issue 跟踪
+
+- 通过 OtakuRoom/Web 的 GitHub Issues 跟踪问题与规格。[Issue 跟踪](docs/agents/issue-tracker.md)
+
+### 分流标签
+
+- 使用五个标准标签对 Issue 分流。[分流标签](docs/agents/triage-labels.md)
+
+### 领域文档
+
+- 本仓库采用单一领域上下文，使用根目录的 `GLOSSARY.md` 和 `docs/adr/`。[领域文档](docs/agents/domain.md)

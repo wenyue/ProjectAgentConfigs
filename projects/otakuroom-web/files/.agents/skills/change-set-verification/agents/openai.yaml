@@ -1,0 +1,7 @@
+interface:
+  display_name: "Change-Set Verification"
+  short_description: "编辑前记录基线，编辑中按需检查，变更完成后委派最终验收。"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#2563EB"
+  default_prompt: "使用 $change-set-verification，验证当前已完成的变更集并报告检查结果与证据缺口。"
