@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:56734ec4c6979bbcaab447d6efef593bc488a003cb9f1ad40e827cd1eeb5defa",
+  "claims": [
+    {
+      "id": "claim_58a7872369d745e9a1e97c98491742d4",
+      "statement": "In-page Back follows logical visits and view resets discard outdated filters while preserving review guards.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture.md#L31-L50",
+          "version": "repo-lines-v1:sha256:95b7a70187eb36f3fd761d4ebdd4c50c21ec7b8b3a8a152f27ce2c3b4c70cb53:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2ZTU1OTkyMmI4MmZmYTQ5MmYxOTNjMmFhOTUxNWQ0ZjJmODViODljOTEzYTkzYjYwNDgyMGUxMDBiMjZiMzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0YjBiNmJmYWYzYjdmN2EwNmY2YzI3ZmQyNzkwMThhNjRkNjBiNTlmODAzOWFlNzYzZjM2ODcyODAzN2RmODAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFiMDA1ZjU2ZGIzMzE2YjIyYTFjMTZhMDZjM2M3NjNjMDRlYThiNjMxMDY5MGQwZDQ2MTYxNzVmYThlMzUzNTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI3MDMzZGNiNjExZjI5YTFlZGVjYjEzMDRiZmMyYmIzZGE5Y2M3YjkzYmVkMGVlMzMwZjZjMzhjYjJlMjdjOTIifQ"
+        },
+        {
+          "resource": "repo://src/app/navigation.ts#L45-L84",
+          "version": "repo-lines-v1:sha256:3072513f7e14b1b9f6eecef324db501537cdf755fed2729e03b3098f1b25bb31:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUzZjkyZTQxZDNlNmVkNzdjZTMwZTBiZWMzZDE3NDJkZTRjNDUyZWI2YzFhZDA0M2Y0ZDQwYmNhN2MzZjYyOTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ1OTMxZDg4OTAyNWVlOTExODI4OTk5ZTEwMmMyNzJlNDA3ODlmMjUyOGYxOWViNGVhZjQ2MzdlZTdiN2JlYmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNjMzQyMjFlZjk2YTM5Nzc3N2M3OWIzZTRhYWZkMGQ2ZGE3NTEzMzdhMTA0MTczMDYwNjA3Yzg5YTFhOGI5YjEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_14e9deeb67ef47e6b16773f7bd700ccf",
+      "statement": "A scene path identifies an album and scene while viewport restoration depends on independent authorization and matching publication details.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture.md#L96-L102",
+          "version": "repo-lines-v1:sha256:eb35e335a3b2e7356ce471734d23582e42a72c25f0f09c69cb5b6da0bf700716:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDY2N2ZhNTA1MzY4NzkwYTg4OWUzODQ4YjNhYzhkY2ZjMGI2ZjE4MzNjYjg5OWIzNGVmOWJmN2I0ZGRmNWYzMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTZiN2FjZDFlMDhmZjA2Yjk5NDMxNTFjMDBkZGY2NDI3ODhmMzIwY2Q3MjJhNjBiYTg2YmI4Nzc1OTQ1MTE0MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODZhZmUyZDEyYTRjMjc3ODFjMWVhMzkyZWZmNDcxYWUxNTc5ZmZlOWI4MTBhMDRmYjM0OWY1ZDU3YjgyYjViMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzg2MjU4Yzc0Njc3MjY1MDViODQxZTJiYTlhNzZmYTIwOGQyODU2Mjg5MjNiNTYyMjA4N2U0ZTgxZWQ5NzhlZCJ9"
+        },
+        {
+          "resource": "repo://src/app/routes.ts#L14-L16",
+          "version": "repo-lines-v1:sha256:6ebee818ee295a632d58da1994a6d5de361a71bb24de5179e7123b48829004a2:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWIwNTgyMDA5ZDcyN2MwNDFhZTVjZTdiZWM3NDVmYjVmYjNjNDAzMjNiZDVmNmNiMDE0YmRiZTEwYTVmMDg1NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzViYTY0ZDBiZmZlOTRjYjZiZGRlOThmOTNiZjI3NWZhZjhiZTU5YzNjNTg2OTAxZTIyZGMxNzI2YjU2NTAzNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzhlN2NhNmVjM2NkNDJhOWIzM2NhNzcyMDFhNjk2ODcxZjc2Y2RhNDg5ZGMyZjE0MGQ0MzRhZDg4N2FiZDU0YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWZhY2U3ODU3OTFmMGE4YjM3ZWNlMGY5NjU1YjA4MjFkZjRmYmQyZWI1MTc0ZjZmMjliYjZmMThkM2ZkYzY0OSJ9"
+        },
+        {
+          "resource": "repo://src/reader/session.ts#L50-L74",
+          "version": "repo-lines-v1:sha256:65339e3ab222f4a819a1fec9e6fe00d6209ea49716bcb216012f37b5ce8956b9:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBjOWIwY2ExOWY1ZTQzMThjZTM2YWRmNmFjZTVlNTExZjIxZWU4ODRiNzgzMWI4N2UwZDM5MWE2NTU2NzczYjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRjZjk1ZjJhMmZmNDU0NDJlMTM1ZDA0ZjY2ZmIyNTRiYTcwMTBlZTMyYmU4YjNhY2EwMDI3M2UxNzdkMDlmMjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJhNmViYTBjNDU2MDFkZjE5YWY5NGNkNmFiZjNiOTQ5YjgxOTgyNTk0ZDljM2ZlMWQ4MThjNTA5MzUyOGEyZGEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b04063347d4e4fc489a4720e9f0f1a57",
+      "statement": "Video restoration sets rate and bounds elapsed time at metadata load without automatically restarting playback.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture.md#L42-L50",
+          "version": "repo-lines-v1:sha256:7c16b993b52061371bacef42d896fe6c125d52a9e2d1efc48a5c5ccccaf0f997:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTEzOGUwZjYzMzY3MmNkNTY5YTIyYmE2MzcwNTNiMTVhNzVlNDMyNmYyYTk0NjBlNzQyY2EyZDdiZjcwZDE3NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDRiMGI2YmZhZjNiN2Y3YTA2ZjZjMjdmZDI3OTAxOGE2NGQ2MGI1OWY4MDM5YWU3NjNmMzY4NzI4MDM3ZGY4MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjUzNWY2OTNmMTYwMWE3ZjdjMDIzYjEyYmQzZTg3NTNkY2ZmY2RhMmExZjMwNDczMDI5ZTZjOWI4YmZhNDkxMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjcwMzNkY2I2MTFmMjlhMWVkZWNiMTMwNGJmYzJiYjNkYTljYzdiOTNiZWQwZWUzMzBmNmMzOGNiMmUyN2M5MiJ9"
+        },
+        {
+          "resource": "repo://src/reader/VideoPlayer.vue#L185-L201",
+          "version": "repo-lines-v1:sha256:8ec82cfd527600b51e04c70734ffbfac9b7cd53de2adc6bcb87d39f3651ef17f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIyNGUzYjNjZDVlNTE4OTJlNDJlNWJjMGE2NGUwNmY4Y2JkMjZjZTQ2ZWY5ZTRkZDdiMjExZWRhYTFmZWVmMDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIyMzUyNTg5YzM0ZDNjNjA2ODU5MzFiNmVjYzRkNTA5OTFhN2M1NmM4ZmJhMjg5NDExNDY1NzY5MDI3MmNhYzMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNhYTY4MDg2OTI2Y2FjZjdmYWMxMDE0N2I1YjY5NTkxYmFlMWE1MDNkYzBhYzJmNWIwMDAwODQ2MzcyMjdjZmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQwM2ZkZGMyOTBjODJkYzY5NGM3YWI0YzE3M2NhNWY0ZTkwNDdmMDFhNGRmY2VhMTQwMjYwMDA0ODExM2JhMmQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ad164872238048da9a74e4fb20831dc0",
+      "statement": "Visibility checks gate delivery and normal progress, with historical review excluded from normal progress writes.",
+      "evidence": [
+        {
+          "resource": "repo://src/reader/session.ts#L309-L355",
+          "version": "repo-lines-v1:sha256:3c95e78f16ae4889c66ed20bdcc50e90b052f194dfcdce8147a0c5f0b1b43c7c:eyJzZWxlY3RlZExpbmVDb3VudCI6NDcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU5NTVlYWMzZjc2MDBiYmMzYTI1N2VlZWQ5MjYwOTE4NTcwN2NjMDk3NmU1NjEwMDRmMWRlYmFlNjQ3YWMwYzciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEwZjNiODU5MTRiMjZhZjlhNDg2ZjIxOWY4MmM0Y2U5MjZjMzY1NGVmMTU0NDY3ZmQzY2NlMGUxYTBjODExY2YiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhiYTM4NzVhNzA0N2FkZTFlYzUyYWZkODA3YTA4NDY1MTdkOWZkOGIwNDQwYmQzNzM2NzlmM2NiZWY5MGE3ZjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA2MGNkYTg1MjIyNzhiMDI3OGM2NWIxOTU3N2JiNTUwNTg2N2E0OWJhZjJkMmYzZjRhMzk1MWQ1MWNmNjlhYTMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8631086f69564e2fa04005c31f33e884",
+      "statement": "Manual and automatic scene transitions sample the outgoing frame before its normal checkpoint may have run.",
+      "evidence": [
+        {
+          "resource": "repo://src/reader/ReaderPage.vue#L178-L186",
+          "version": "repo-lines-v1:sha256:0ffc6efde3f0ded7ac665b33ce9756639107ab9b76510ae9078a382f7696a16a:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWM2NmM4ZDZiN2U3MTdkZTZkZDg5OWE0NmIyNmFkMjY1ZDM0MmU5NGU2NGEzNmVhZjQ2NjUyMDU4YWU4MzU0ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg5M2Y0MGUzNzgxZWI4OTZjODJkMDQ2YTA4MDY3YTExZTM1Y2RmMmYxZGZhZjI2ZmVhOTBiOGRiNjY3NjQxMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWNjODYyZTg0YzU3Nzc3MDU5NTg2ZGNlNWQyYTg4NGQ0NDUyMWMwNjRmYTczMTcxNzViMWQ1NTZkZmU2NWFlMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTdhNTg2Njk3NzBiMWY4N2E5MjQxM2M3YTBlZjlhMDVhZTI2OTk3YzZlY2FhNGVlZGJmMmE3YmU2MzdjMWM5MyJ9"
+        },
+        {
+          "resource": "repo://src/reader/ReaderPage.vue#L215-L223",
+          "version": "repo-lines-v1:sha256:5616cc681b7570ea8a0e94ce1781f3e58cfca54eacc6d80d46a01f1337064291:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzhmYWNlZmM5YzRlOGRjN2ZlOGEyMzNjODY0MmU5YjY2ZDhmZTIwYjllOTcyZGJjYzU4YzBlMWEwMjIwYzA1YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmI1ODBlOTY0ZjgzYTQ3M2Y0M2Q0NDM4NDYyOTQ5ZDY4YjU2MDBmZGE3ODdmMTYzNzQ1ZDAwZGU4OWNiZjM2YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWJmZGVmZDc1NjcwZmM0MjM2NWQ1M2M3YTk4YzNiMThkYzE1NWVlMTBkOWZlYzhhMmI0MTViNDU1NjkyYjQ4YyJ9"
+        },
+        {
+          "resource": "repo://src/reader/ReaderStage.vue#L223-L239",
+          "version": "repo-lines-v1:sha256:6ff1117de3a866c0d57b78f49a6c9f3f3d85c4a2aec38a7fc00312b43fee3e31:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRlMzc1YmRhYjM2ZDMyNDlkZGU5YWY3OThjZjM0OTM0YWE3ZTdiOTcwOTZmODFmNzVjZGY1MTE3Y2NkNjM2YzgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI4MmYxMzYxOWIxN2YwYWUwYzJlMjRhZTc1ODY4YTk4OTE2YzJhOTAxNjE2MDM3NzQxMGQ3MzI5ZmZjYmEzNDkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImYzMDg5NzkyMWU5MGUxMzUyNDRjMThlZmI0Yjg2OWQ2MWU3MTA5NWIyNjlhYzM4NDM1ZjBiODY3MjM0MzdkMjMifQ"
+        },
+        {
+          "resource": "repo://src/reader/session.ts#L368-L375",
+          "version": "repo-lines-v1:sha256:e3b8f59a3f66632b9271846dbfc1adaed8bdffd3f02a65a34becbe199402b863:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2ZkMTc4OTlkYWQxMTIxZTIxZmQyMWJmZDIzOTQ1ODZlMDM4ZjgxNzdkYmNhN2U5MGMzZGIyYWYyMzk1MDc0NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjdlNTc4OGQ1ZDlkNzNkMjRhODFkYmMwYTVhNzRiZmE4MmM5YzNiM2FmOTllNTJhZjc5NmU5MGI0NjhhOGEzZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjEwYzBhYjVhZTAzZDY3NmNjMTg2MTM5NWRlZTU4OGJlZDczNDQ1YjVmNDFiNzFhYzkxMWNkN2QwOWM3Y2RjYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjBhMmMyMmNkZTEwMDJjZTJlZjMzZDI0ZjI3MmJhYWYxZTY2ZmRjOTVjZjUzMmI3YzFlODE5NmJlOTE0YzUxMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4dc54f1326f84edcbd1abdbbcb984d2a",
+      "statement": "Delayed sampling and pending writes are covered by a return-to-page-two test that checks the purchase count.",
+      "evidence": [
+        {
+          "resource": "repo://tests/media/account-reader-ui.spec.ts#L141-L163",
+          "version": "repo-lines-v1:sha256:e18378cecbf270a7c4107ef8f82343edb3b779c289ffff93a4eb08b2a1952bec:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUzODk4YzkzZTAyYWQ0ZjcxNTE4Y2QwMDdiNGU2Nzc2ODYyY2E3YzM0MTUxZjQ3NWZmNmFmMDQ0MTI2MmI4ZTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ4NTRiMzc0MjU5YzQyZGUzMmU2OTk3MWZlNzg4ZDM0MDczMzhhZmJiMGZmMDA4MDM0MGIwZGM1OWFmOTYzZjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUxYWE0NzUyMmRkYWM0MjJmYmIzNGMyMTY3N2JmMTk3ZDkwNDkxODY5ZDI4ZWNiZTkyMzVmMzkzMzkzNDhmODMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVkNjhjZGQxZWZiYWM3MGEyZDcyNmRmZmFhMGU5ODU1YTBlYjVlYjhhMDNjNjU4MTY0MWNmYWYyZmRmOWJlYjYifQ"
+        },
+        {
+          "resource": "repo://tests/media/account-reader-ui.spec.ts#L79-L89",
+          "version": "repo-lines-v1:sha256:1fa2e0c4059816fff2673f425d36aab7d6a18fef522c6aa9ffde24a4333ffac8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImExMmVlZTFkMGRmZWUwNTI4NDFhMWYxNDY0MWIwNmU3MmMwN2ZkMjhhOWJiYzU3MTNkZTZkOWU2N2Y3N2Y0MDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI2MjJlZDNmZDdmNjc5YmM3YjI0NzY3NjZjMTAxMGQ4NGNkNThhMzE1NGQyNDEwY2U1ODRjMTJmNDljYWEwNjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk4MDFkNDdkMjc4MDY5OTczYjgzYzc2NjRjMDliMzFmZjhkZDA1YjA4NWJlZTUyZGY3NTQ4MmU4MTNhNjQ3ZjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJkMGJiYTIyMGQzMTA5MzFlZGZlNjE3ZjRmYjMwOTIxYTQ3ZWIxYTEyZWQwYjczYjM4MjQ2Y2M2Yzk5YTU5ODgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_225f9d0ab1b24472b251e033370fbfe6",
+      "statement": "A visit token gates tab-local exit hints and the reuse of earlier in-memory scene positions.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture.md#L100-L110",
+          "version": "repo-lines-v1:sha256:f0e3caf5f4ba786eb04a7c7f560f29bf10ca1042ef46ec710e7c16ab0916db71:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZiZTk1ZWFkMDM3OTU1ODIwNzJkMTQ0NzZkOTRjM2UzZmNiY2U1ZWY0NGYzMGUyMmEyOGY3YmI2NjM0OWE3NTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIzMTA5Mzk1MGQwY2I4ZjQ2Zjc1NzdlMWQ0Y2YwOWI1NGQ4ZjY5ZmE4MmUxMzEzMGY4ZTk3OTRmNjk3NWI2NDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk0M2U1Nzc1ZjQ5MWQ5ZGNkNTllNjU3ZGMxZDcxNzU0OGQyMGIxODcwODU3YzFlN2E2MDQ5YmI2MzAyNDMwODUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ2NDc5MWEzZDBlNzA1OWFhMmUxMjFlZWNjOWYwMTdhMTBhZmEyZDQxMmU5ZGEyYmI3MmNhYzI5NzRiMzA0NDIifQ"
+        },
+        {
+          "resource": "repo://src/records/storage.ts#L136-L166",
+          "version": "repo-lines-v1:sha256:105f57b0e1c0a93a619221264b1a274149ea2d67e82a615506823fd7fe36ab0f:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ3MjJmMTlkNTZlMTY0M2JjNjE0MWFmZDIxNWIwNTI5ZGIwNDA0OWE1MWNmMzUxNjIzZjdiMDMyODY0NzdmY2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3OWIzNGExMzQyMTQxNWRmNDdkMjNiYmRkNzFiM2JjN2Y5NmUyZjg5YzYzYjY3MjE3NGM0NzE3YTgzZGE5ZDMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ2NzkwMjY0MTgyOTQ3OGQwZDEzZGQzN2NkMTYwYzBkNjgxMWUwODU1YjI2M2EzMzVjMTdjZmYxMWY5ZTJkYjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNlMGNjYjlkYTIxNDJjZWJiZTIyZDUwNzhhN2JjZmNhNjI5MDVlNjU2MDk2YTc5YzhmYmY1MTcyODE5ZjI5MTAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_fe3596d806e3478fbde12bc3f1929209",
+      "statement": "Cross-tab removal discards outstanding visits and undo changes the visit token.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture.md#L100-L106",
+          "version": "repo-lines-v1:sha256:cafcc917e043b453d3b04974129612c9a4edf7916e71c4d3e818817e073717d3:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmJlOTVlYWQwMzc5NTU4MjA3MmQxNDQ3NmQ5NGMzZTNmY2JjZTVlZjQ0ZjMwZTIyYTI4ZjdiYjY2MzQ5YTc1NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmQxMTFlZmExYTcwZjI5MjQ4OGFmYWQ4MDc3YWVlM2FhNDU5YmRiNjFhMWIzOWIwZjJjNmQyNDY5YzIwZjliMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTQzZTU3NzVmNDkxZDlkY2Q1OWU2NTdkYzFkNzE3NTQ4ZDIwYjE4NzA4NTdjMWU3YTYwNDliYjYzMDI0MzA4NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWFhZjJlNzM1ZDlmZWU4NDdjMDZlYTE4ZjU2YWQwNWJhYzIxYzk2Y2I3ZTVlMjY1NmI0ZjllZWVhN2Y0OGZhMCJ9"
+        },
+        {
+          "resource": "repo://src/records/storage.ts#L568-L607",
+          "version": "repo-lines-v1:sha256:0f782cc011510c0cb39f8886330f2872c47cd6fe1e4891ff25780995a0d95b03:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxNmQyMGJmMjlkMjQ3ODg4YjgyNWI0YTdlM2FhMmQzNGVmMzhiMzQwOWU2NGE1ZWU3ZGQzZDczYzhkZTA5N2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAyMTZlMzU0OGU1YjE1MjRmZTc1NDhiOGFmZDljMTkyZTk4NDA0MjZiNTExNjFkMGU1YzNkZTk1ZDQzNWU2NDYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMxNzNkMmIxNzgzMTZiMzRhYTFiODJjZGNhMzlmMDVhMzhiODE3YzMwMjQ2YTVjZjYyMjQzODRhMmFjYzk3M2UiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI3ZDNkNzQ4M2Q2MTdhNjA4ZGEwOWZjNzFiNDBlOTdlODVhOWFjYjIzZjMwMWY4NzhkYWY0YWJkZDgwNmEzM2YifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-29T07:07:36.168Z"
+  }
+}

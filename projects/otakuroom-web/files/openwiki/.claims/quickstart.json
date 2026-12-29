@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:97d84959cc73af5375ce58bc398d34fde346663bd9011b9cb5c0e262211840d2",
+  "claims": [
+    {
+      "id": "claim_7da0554f278f402eb83b1b6fe7e45dad",
+      "statement": "The static Vue client connects directly to authenticated peers and provides read-only access to publications.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L1-L5",
+          "version": "repo-lines-v1:sha256:e414c73299b6d15dd3845a7ffe3d39a0ab649836f53e4a18f2b94bf2872d5d77:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjMyZTlkMzZmNWEyN2RkNTU5NTM4NTAxZjc1ZjRmZTEzMDU0MmQyNzE2Y2FkZDVlZGFiNjQzZmFmNjVmOTFlMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWMxOTkxM2I4OTZjOWMwOGM4YWU2ODEzY2IxMzIzZDFlMzJhMmNkM2ZhZDY2MjAwMWYyMTI2YTQzMGM5ODdkNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTQ2YzY3MGI5OTJhMWIyODdjNzkzOWM4YzQzYjA0ODdkMmJmMDYzYWYyMWI3NjY3ODgzYzI4NzllYjBjYjdmOCJ9"
+        },
+        {
+          "resource": "repo://docs/architecture.md#L3-L5",
+          "version": "repo-lines-v1:sha256:e3bbdcab605a7ffcb4a4fc6d9b7ab1da8871e67c955691ba359f554d6aac3057:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGJlZWRlMzE4ODBjNmZhMzJmMWY3NWM5ZjY5M2FmZGRhN2IwNzllNDhjMzUzY2UwNGU2ZjgwZWM0MWU4MDgyYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjZjOTNlMjBkMGVlYzgyOGY3MTNhY2VhODIyODIyY2Q3MjE2MjFjZjg1NThlZWVmZjllNDYwNWZiN2Q2NTY5ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGU4MDc0MWZjMDA4YjlkNjliMDM0ODM4MjY0ZWFkMmI1MGY2OGZjM2U5MmNjNTMxMGI4OTRmODYzYjA2NWJiNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWI1NzJmZTNjNzM0MTQ4YzJiNjEzODkxODE0ZjQyYjk4NTA2OTAyZWJjOWE3OGMyYjYwMDYwM2FlODMxZTYxZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_75004d1fd4e94a0d9ce1a1f71fec45c0",
+      "statement": "Vue waits for initial routing and focuses the document reload action on failure.",
+      "evidence": [
+        {
+          "resource": "repo://src/main.ts#L8-L17",
+          "version": "repo-lines-v1:sha256:1fcacfc859316184939a94d12184e77cc2bcf841c349d06fb7e06994e8f73f01:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU2NDA2M2U5Nzc2NGM2NTk0YjM5MWM3ZjRjMzc1NTg4MTE0YjIwMWM3YmE2YTdiMDI5ODBkMmIxNWUyODIxNGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZhZmJhMDUyN2MzOTUzYzRiNmUwZTViNTczOWJhODM2MTJmODA1M2JjZGM5NDY2NzMwMTkzY2QxZDU5MGI0MDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRkMTU1MDYxZjZiNmM3NjlkYmYyMzdjMDQ1MjA4MWRiN2E3YmM5YTJiYWJhNDI5NzUzMDM4YjkzZTQ2ZGNiNzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_08fe6e59389848dcb7186a32a4a60c80",
+      "statement": "Configuration failure stops startup before restoring local records and initializing the account.",
+      "evidence": [
+        {
+          "resource": "repo://src/app/Shell.vue#L70-L87",
+          "version": "repo-lines-v1:sha256:3243982d8488f7fdc8a1b5b6e21ab6dc37fe778b1c5ac1f8fedefbeac346250a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk0NTRmMjYzMjRiZTNlNDM2OWE1MTM5YTQxZmZhZTM2MjcwZmVkODI5NGU1NWM3MWZlOTkwNTQ1Mjc1YWQ1MDQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJjYzlkNzJkNjNiNDYzMzA1MmM3YTNiOGU3NTNjZThmMmQ5OGZkMmNhMTE4YTZhODI0ZmEwY2M1MGYxZWJkYTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA3MTE1MjZkYzkzYWViODhjOTI1NzkwNWEyMGRkMTk4MTkzNDQ0ZTE5YWIxYzM3MTlmNDc0NDU3MTIwMzViYTAifQ"
+        },
+        {
+          "resource": "repo://src/catalog/config.ts#L68-L83",
+          "version": "repo-lines-v1:sha256:e0a94a0fac67291d0de44e94e5c26731c1d487999d355305983effba810c1d78:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcyOTliMzI1YjQ5MTZjOGQ2YTNjMmVmMGFiY2JjZjNmY2M3OTdiOWZjNWVkZmY3N2M3YjU1NDNhZjg3MGJjMGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiNTgwZTk2NGY4M2E0NzNmNDNkNDQzODQ2Mjk0OWQ2OGI1NjAwZmRhNzg3ZjE2Mzc0NWQwMGRlODljYmYzNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_68cddab0ab92489786e40cc65ac1e9c4",
+      "statement": "The shared publication page distinguishes an album card selection from a scene route and navigation alone does not authorize a purchase.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L46-L53",
+          "version": "repo-lines-v1:sha256:0495007c073c1d4179cd3d1340a8761bbbe4facba62fb5b8f5106a1f66db5b8a:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDgwN2FhZjZiNDlmM2Q2Mjg1OTgxMDQ2MjM1M2QyNDhkY2ZkMzg0N2ViY2RhYjRkMmRmYzBhYjkxMTA0ZjkwMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzNmNzlhMjkyODMyNWFmYTY1OTUwOWZiNWJjYWEzZmIxNzgwMjAzN2Y1NDg4N2RmYjc1NWZlODA2ZWJjYTRkYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDU3Mzk2NTU0NWUwNjlmZWZiZGYzYWQ4MGNjYzhjYTczNzg0YTcwY2U1ZGMzMGJjZGFlNmExZGJiODIwOGMwYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDAwNjBmMjgyNTFjZjk2ZTdjMDY4OTA0NWJlNWQyNGYxMzljYzI2YTgzMmFhYjNiNmE0ZTQyMGJiMGRiODgxMSJ9"
+        },
+        {
+          "resource": "repo://docs/architecture.md#L11-L18",
+          "version": "repo-lines-v1:sha256:a521911435a534f071922d006abc66301226811fc83cb68ffae52a61bccb5a68:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDZjNzkxMWUwMjVhMTQ4ZTRkNjc0NmRhYzgyYTE0YjI3Nzg3MWU4NjI5YjUwMzYwZDA0ZGViMTNkYzA4ODU1YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTdjM2JiYjNiNWNmNjJjY2E5ZDc3YjRjYmNkZjg3MzI3MWUwMjg4ZjAyYWU5MzljZmY3NGRlMjQzNWQ0MzljOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2UyZGE5YWJhZGU4MzdlODE5NjQzNzkzMTBkMDg2YmQ4NTNlYmFhZDQ1NTViZDM3MGJiNDAwZGRjYTg4YTJmYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzlkMDk2NTlhNmViN2MwNWE1MzI2M2RmMTQ0ZGIxZmQyZTIyOTEyNWJhNDQ5MDJlMTEzNjdkMDFmYTRmMWZjZSJ9"
+        },
+        {
+          "resource": "repo://src/app/routes.ts#L14-L16",
+          "version": "repo-lines-v1:sha256:6ebee818ee295a632d58da1994a6d5de361a71bb24de5179e7123b48829004a2:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWIwNTgyMDA5ZDcyN2MwNDFhZTVjZTdiZWM3NDVmYjVmYjNjNDAzMjNiZDVmNmNiMDE0YmRiZTEwYTVmMDg1NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzViYTY0ZDBiZmZlOTRjYjZiZGRlOThmOTNiZjI3NWZhZjhiZTU5YzNjNTg2OTAxZTIyZGMxNzI2YjU2NTAzNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzhlN2NhNmVjM2NkNDJhOWIzM2NhNzcyMDFhNjk2ODcxZjc2Y2RhNDg5ZGMyZjE0MGQ0MzRhZDg4N2FiZDU0YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWZhY2U3ODU3OTFmMGE4YjM3ZWNlMGY5NjU1YjA4MjFkZjRmYmQyZWI1MTc0ZjZmMjliYjZmMThkM2ZkYzY0OSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_ece47fad3b3f42f7be8a2dfa823a2ce7",
+      "statement": "Production reading uses a native decoder and viewer account while isolated media tests use synthetic accounts.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L33-L39",
+          "version": "repo-lines-v1:sha256:654ed9af485bf7cad0dc4aff2c46328369cffa104e8d6ce9ce1ffaf30b078805:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDU2ZGM3MDI0MzUyYmFhZjY0YTE3ODI2NmE1NzRkZmE2Y2ZhODQxZTA1MTE4MmRmMjI4Mjg1MjNlYzljM2M3OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjc2MThhMDNhOTg4MTMwYzNiNDg3M2YwMGI1ZmJmNmQ1NWYxYmYzMzBiMGViNGM0Y2JlZDk2NDI5NGE3MWJiNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGNkY2M1MDU2MmFmY2Q2MjIxNmNlYzUzNTYyYjYyNjU0Y2Y3NmFjNmJmYTNkMmM0MmU2YTI0YzJlMDU1YjJkNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2M0NTMwZTI4ZmMyMzlmYjA1MWJiNTQ2MzIxNzA3Njk4ZTE2NzEzYjRkY2Y5MjYwNDM4ZGM5ZjBhYjVmNTU3NCJ9"
+        },
+        {
+          "resource": "repo://docs/architecture.md#L202-L209",
+          "version": "repo-lines-v1:sha256:3a636a16b7b3878377860f8259f786128f0d2e4b5063c2057e2b5edc5cec685e:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGEwNTc5YTBhMWM3ODkzMjJkZTk1OTg2NmFlM2VhYWRhZDljZTQ4YzQxNTMyOWM0MTdhYWQ4NDc2ZDVmNjMyYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTIzODZiMTBkYjZhM2Q3NGMzOGU3NDI4YWQ3ZjZhOWEwMGVhNzZhMzRhZjMwZjRiYzU0ODk4NzU3YzFlYmMyYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjc1MTRmMmMxNzQyZDAxYWYxN2I0MGVlMDU5M2Q3NTg1ZDI0YjI5N2ZkZmUwMDQzYWU0ZmRkN2VjNWQ2ZmNhNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmE2Y2E5NGUwMWQ5MDQ3YmU0YzhhNDZlNGVjMTBmNDc2N2E3OWQ2MzA0MmZkNTdiNWVhYzA1YjY4NTk5MGYzMCJ9"
+        },
+        {
+          "resource": "repo://package.json#L10-L20",
+          "version": "repo-lines-v1:sha256:90af69c82ba9e68c0fe7d05838451ba4b94c22b37f44b9979cd14a1e45ff0cb0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0ODMzZDU5NDljMDNhNDBjYTk1MjQ5MTYxMGE2NjU5NjQ0YjNhYTQ2NjM2MmY3OTkwMjBkYmYxOTgxNTQ3ZGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM3MjFjYWRkYjU5ZTJkZmM4OTQ5OTk0NzcxYTI2MTdmZTMzMDViZTNhMmRiNGVmMGRjNzU3NGVlYThlZDhjNTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYxYjU5YjllMDE1NjZhNzJlMTg5OWNkZDk2Y2Y2ZWE0ZDMxMTkzNTczZTI2YzVjYjk1NTNhNGEzMzBjYTYzMTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRhMjc2MzM2MWQ1MmYwM2VhOWUzMjY0OWNkMWFhODExNGJmMjEyYTBkZDk0NzBkNjMyMDBhODkwNDRkZjJlNWUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-29T07:07:36.168Z"
+  }
+}

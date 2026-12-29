@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:26ffdc56304b6dbcb0c92d2a7d52dc04122fca100671f2b957b2a129d4086a15",
+  "claims": [
+    {
+      "id": "claim_5701593d15b74b328c38a551448df30b",
+      "statement": "The production codec and video readiness checks precede scene authorization, which is outside the bounded data-read retry.",
+      "evidence": [
+        {
+          "resource": "repo://src/media/native-scene.ts#L219-L245",
+          "version": "repo-lines-v1:sha256:48a3ac1b223f17f20337f8a11c51aaa4490e9bc88ff8591af25626031891b563:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZlNjc5Mjc5MTgzMDBhMjQ4Y2RmYzE4ODI1ZWY4NjQ3YzE0YzUzYmIwNzNiZGRlNzQwZjc2ZGU0MjRlOTFlZGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhmOTFjM2FhODAxZGI0Mzg2NjM4NTY4ZDA5MmViZmM0ODFlZjZlM2U2YWU4MWNkNzgwZjUxZGQ0MWViMDI5ZjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk2MzJhMTY2YzlkMDU0NzAyZDk3MDZjMjE0NGY0YTlmMDViYTdhNTQ3ZjhhYmU5NjgwM2Y1ZjMxOGIxODY4YTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc5OGE4Yjc0ZDZhY2UzMWZmNzNkNjg4ZGFlNDVmZjJmYjA1ZjRiMGFjZGI5Nzk3NWFiMzRkODE2ZDhkM2UxYzkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_267904513f284ba0a9d3ab659236d0bc",
+      "statement": "Attachment authorization follows format probes and requires a candidate file.",
+      "evidence": [
+        {
+          "resource": "repo://src/media/native-scene.ts#L181-L216",
+          "version": "repo-lines-v1:sha256:de60a0ca8d6f59d95dbc8b3ad4312b022a9e4684512b45624542aa32065424dc:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA4NmE0ZTdhMGYxNmJjNzViMWQwZDNlZTdhOWZlYzYyZjRjYmQ3ODVjODczYWI1ZDg1NTE2OTRlOWYxZTcxN2EiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ2OTBhMWYzZGZkMjhkMmY0MTdiOWE4ZTNmNjJiMjc1ZDQ4ZDNjMjRkOTgwNDg0ZjAyZWZkZmNmODA4MDgwNGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJjN2JiNDRhMWU0NmI2NzAyMmMyMjNlZWVlZmNjNjc4MmJhN2E1YTNjN2RmNjUxYjM1MjVjNDc2ZDVjMDAxZTQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f1b5484d0138443aba270f1d5ec05c08",
+      "statement": "Only the requesting window can supply a registered handler for the worker's private media request.",
+      "evidence": [
+        {
+          "resource": "repo://public/media-worker.js#L12-L30",
+          "version": "repo-lines-v1:sha256:7e682e9273cb2071c19caf2a91f9faf8c0ad660b4d3b56ccad7a02f9bba7a9d0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI1YTUxZThmNWM4YmQ0M2JkYmYxZDdkYWM1OWQ2ZGUzOWVjOWM2M2FlNTM1ZjhjYWY0YjMwMWQzZjMyZjZmMDgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZhYTNmZWUyNjM2OTliMGYwMjgxMDBlMmI3ZGZkMzhlZWZjNWU3ZWVlYjE2NzYwNjBkNzVlMmRmOGUyZDA4NzciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU3NDk0ZTMxYzFiN2QxMDc1N2YwMTgzNGNkMGVkNmNkZmI2MGJhNDNmN2Q2ZTM3NmQyY2NlMDU4OTUxNTBjMDAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZhZmExNGM5MGE4MjI4MWEwMmMxMmM0Y2RlNzVhZjFiYTAzZWU5MzM4NmU4NjMyMDU4ZjNkMzVjNTU2ZDdmNzEifQ"
+        },
+        {
+          "resource": "repo://public/media-worker.js#L66-L74",
+          "version": "repo-lines-v1:sha256:e08399a14a270b8baa7771786c8e730db81fb2f12c324f8c75fd29f8014e0ea9:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjRlNzcyOTgzZTE5OWUxYmUxYWQ2NmJlOTk0NTI2YmE3N2UzODk0NzVjNWUzNjYzZDQ2NzQwNzc0NWZhOTk5NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjI0M2I3NGZkM2U5Mzg2ZjM1MzYzYzliZDFmMmY4MDIwMWQxNWY1NTQzODY0YTI4ODg1Zjc3ZGU1YTAyNmQ0YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWM3OWY2NmRlMWEwZjY2YjBlZTYzNWE0Nzk5MjYxMmEzNmQyMDZhYTIzNzE4NjQzYThlMWMwNDFjMzlhM2RlMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTE0NTViMjQ2ZWZhMmQ2N2I5OTU5NzhkMTk4MGM2M2E3YWJlZmEwYzI4OTVjNDlkNGI4MDFmYmFlZDkzNWNhZiJ9"
+        },
+        {
+          "resource": "repo://src/media/video-bridge.ts#L8-L30",
+          "version": "repo-lines-v1:sha256:ffb712f5c43b92053b1bd30c34645ddc5d5066b5b4040008ca064a0868f7d632:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRjODU0M2NmNjg1YmUyYzZiMDRjM2Y3NTE5OGE4OTE2ZGQ2YmQ0NjNhNTQ3NTYyZTA5YWNkZWIzYzRmOWQ2MzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM4YmExYjNjZmM5N2E4M2EyNmFmZWY4NDQ5ZDQ3MDc3YjQ3NWNlZGY3NjI4NTc5YjZmOTg1YmZhYTA1ZDQ4OGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc0MjQ0YjRhYTlhNWE2MGU0NjMwZGJiMGM5Njk4ZTdkZTlmNTlkMzc1YmRmOGJmMjRkYzdkOTZmNjI5NGZlOWEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_84c220b0e8df48a080414e6d2b9089f5",
+      "statement": "Worker pulls enforce both the remaining length and a 262144-byte chunk limit.",
+      "evidence": [
+        {
+          "resource": "repo://public/media-worker.js#L76-L103",
+          "version": "repo-lines-v1:sha256:cef0ccd0eeaa8d9c84258ccab1e6e8f3600d8248529ff9e8d160679e1b9621c4:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY3NTg5ZGU4ZmYyOGNlZDQ1ZmI5YzFiZDFjODdhOThiMzVkNzdjZWIxZTBlYmQ5Mjk1YmY4ODQ3ODBhY2EwYWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5ZWE2YTdlY2YxODFlYjE4NzJhYWYwZWUxOGYzZGY5NTUwYWMwODc2OThkZWVjZWEzYjA3MDEwN2M5MTZhM2YiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg0M2E3MzhlYTkzYTI1N2NlZjU0OTU4OTIzZTc1YzcxNzM2MjkxNWNhMTE5OWQwOWY4N2ZhOGVlYjAyY2JmYzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVkMzI5YWFjZmU2ZDE4YjBlZTQ0Y2JjYzQwZjVlMjY2Mzc5NmFiZDE4ZGIzNGIyMmQxOTA4YjRjN2U2YWQ3MGEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d9f684e45e9242c3a64748181fb7dc14",
+      "statement": "Range reads check identity and policy, and page or controller changes retire the video handler.",
+      "evidence": [
+        {
+          "resource": "repo://src/media/video-bridge.ts#L125-L134",
+          "version": "repo-lines-v1:sha256:2faa56e5ccdae883d2069845f8fa1f358b175b4dc94b77ff515a418b20630bfd:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5MmU5Y2Q3MzM1YWY1MjY2ZWU3YzdjMmQzMTdiM2MxZjBhMDIwNTM4YmFhN2M4YzZiMTNiZDI3ZDFmZjllN2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkMGFmMDc0ZDk4NjAwODFjY2M0OGUxNzBjNmFmMDJmMTJiNjNjNmM5NWRmNWVhMmM0Njg0MGNhNDk5NjNjMTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMzNWM5MzBmOTY5ZjA0NzkxNTFiNmM4OTI0Y2Q0ZTJhYjE1OTNmODhkZjBjNzVhYTg2OWRmNGRhMTI5MzYyMmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNhZGI0NmFlOTQ2ZjAzZmU2ZjNhOGVhN2I3ZjcwNmYxYjFmNzUwODZlMGNlNGIxMTY1ZDBkMmMyZmMzOWU0ZDgifQ"
+        },
+        {
+          "resource": "repo://src/reader/access.ts#L133-L141",
+          "version": "repo-lines-v1:sha256:f6bd5f1b01c7acf3948964f969d08f32a6480e6f7e629113633cabb0c91390fd:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODcxZTY1ODg1NmY3YWRjZmJlYTMwMDczYTI4ZDk5NjJlODNjNjNhYTU2NTY2Y2RhYjRhMDY1NDFjMzFhMzQ2NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjk3OGUyNTAzYjhjZjM3YTA2ZjdkNmYwYTNhNmI2ZmUzNTY5MWZiY2FiNTBiODc3NWNhYjZmYWJjNzFjNTkyYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTYyMDQxZjAzZGY0Yjk2MGI0MTFmNGU3ODM2MWIxMjc1MzU1MThhZTFmMGY2MmQwYzQyNzgzYjRlZDlkODU2YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2YzMWQ5NmNjNGE3M2FkMmU1YmFmZGNhOGI4YTc4MTg1MjhmMDE0YjRmZjNmNTk2ZDY4YzFiNWYzMDkzMmExYiJ9"
+        },
+        {
+          "resource": "repo://src/reader/access.ts#L82-L87",
+          "version": "repo-lines-v1:sha256:4d75651a7f88fd2dd151fd4b01450cf49c2eda80a255dd75381d6311b727114d:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjQ0MDRlZWZlYWYwY2MyYjcyOTUzODAxNGFiYjA0ZDY2NzAxNjA4YWY5OTJjZGY4NzA0MWYwNmY1NDcyNzg5NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg5M2Y0MGUzNzgxZWI4OTZjODJkMDQ2YTA4MDY3YTExZTM1Y2RmMmYxZGZhZjI2ZmVhOTBiOGRiNjY3NjQxMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODg3MjI4NzdjOTc2MTMxNjg1Y2Y2MDViZDYyZGZiYWM0N2Y1YjE0ZWExNGE2MjUxYTdkOTAxZTkzNDhjZjVmYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjdkYTMzZGI0MjE1MzE0MzdlYjhmNTY4YjQxNzRmMmIyNDliOWJjNjEzYzY5ZjNiYmJlOTMzZDcxMjlmYWMyZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_e0e7989bdcef4ed09ed9e7707552fe34",
+      "statement": "Reader and network suites cover playback consent, missing first-frame evidence and tab-local replay.",
+      "evidence": [
+        {
+          "resource": "repo://tests/media/reader-video.spec.ts#L137-L155",
+          "version": "repo-lines-v1:sha256:7fdcbd0028c2f8f1d556edfd52ccaeed59ab65460bdd5acba7db5cdfa62074b8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhjZjE2NjYzYzExMTgwNjRhYzUwZjg0OTJhZDc5MjJhNjMxZmQxZWQ3ODkzZTc0MDEyOWE1MmJiYjkyOGI4ZmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJkZWI4OTBlMTE4NWRjNWRkNDMyMjNjN2FjMWUxZDBkZWMyZTNjZTg5OTlkYjE2ZTk2MGYxODVhNDY5NDdmNDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQyYjY3ZDViZGYzYWE5OTE1YTAxN2Y1MGQyYzYxYWMyYjQzOThhOGUwNDVhNDkyNGViNjhlMWQ5NzU2NjZiNDQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM5ZjAyOTU2NGU4NjE3NTA1MWUxNjM4YWRkZDdmNjQxMDlhY2RlMzgxZWYxYWFmNmY4MzZiNDZkOGIwNzYxYjkifQ"
+        },
+        {
+          "resource": "repo://tests/media/reader-video.spec.ts#L448-L455",
+          "version": "repo-lines-v1:sha256:24dc6c48a57f8444149484ae67491501bc309d06284ce22ae47187ebc474d8df:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTYwNmMwOTFjZGNkNDIyZjdkOGYzMmFlNDkzNDVmNTlmNTU3YzlkNDM2YWEyMzUyZjY1NTRlMjY4NDg0ZmNjZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTQ0MjgyYjlmYmM5OTMzZjY0YzVjNWNjMDdiZmRhMmQwOTc3MWYyMGZmN2VlYTc1Yzk0MmEwNzkzY2MyYmY3NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmM1Yjk3ZGYxMWIwNDY0NzQ1NDEwMGNlMGNkZGM2NWNlNmE4NTUyZjNkMjU3YzFlNDA5ZTU0OTBmN2NmNzMwYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDY2OGNjODIzNDQzNTBiZjAzZGU2MGJhMzg0NDQ0NWY0NDg0MTM5ZmRkNDgyZTc3OTUwODRlNmE3NjJlMzgyNSJ9"
+        },
+        {
+          "resource": "repo://tests/network/video-stream.spec.ts#L9-L28",
+          "version": "repo-lines-v1:sha256:804aa266146de1e01b9e33cc40fecca22bf560991f7a58e34ed5ea0a8ad71ff3:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBjMjFhMTI0YTRiYmYyZGZjNmM3ZDJmZDVkMDYwOTg4NDlkMDEwNjY3OWJkOWJlMTFmMjAzMDZhYTFhYmE1N2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU3NWIwMmNkNTM1YTc5YzllODkzNGM5M2JmOTAwMzU3NTIwYjQwYWRhNDE0ZmM4ZDVkNzhjNmZkZmIwZjQ5YTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEyZTIxNzVlYmYwOGQ3Y2VjYTdhMWM5MWU2NTY5ZmNmNzJkMTU2YzdiYmNiNmYzMTFmOWY0ZWQ4NDdhMjFiNWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdlZTkzYjE2YTNiMmJmMGE4OWI5ZDlmYjM2ODA2Nzk1MWM3MjQ0YzJmODUxNDFjMjgxMjI0NzNiMGY1MGI2ZjgifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-29T07:07:36.168Z"
+  }
+}

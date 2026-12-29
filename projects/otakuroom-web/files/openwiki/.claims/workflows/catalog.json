@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:f5e8d2c6421cc76d8986939a4579c91da22d7644149d34936fbdaea24a8fcb0f",
+  "claims": [
+    {
+      "id": "claim_f825ce031b6f410181b69aba0a19a9f5",
+      "statement": "Directory retries can join an active attempt with up to four workers and retain independently verified data on transient failures.",
+      "evidence": [
+        {
+          "resource": "repo://src/workshop/directory.ts#L119-L154",
+          "version": "repo-lines-v1:sha256:dd6e7700222ee00d7004e07058a9ee24d9832c6438ed5cd61ae7432f331203f1:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2YTE1MTRhODVmMzgwYzExM2RjZWMwNTdhNGQwYWMyMmM5MWJmNGRlMzNlMGIyOGVmOWY2NGM3OTIyOGI0NGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJiNmVjMGE4OWNlMmQ3NTE2MDg5MjhjYTlhMmQ0NTE5YmFiM2U4MTI3OTZkZTU0NzZlZWZkNzViZDNhMDZlNTciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE0ZGM4ODBkOTIwMWU0Y2I0YTRiOGUzMGIzYzU0YTdlMDQzNzY0MWRkY2MzNzY1ZGFlMTYxMjc4MjUwODAxMDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc2NzJkNGZhNmJmYzZhNjFjM2E3NzQwZmE2ZGEwOWQ4NTM1NzNlNGVlN2RkYjEyYzhlNzY0MjNlZGY2NmY0NjUifQ"
+        },
+        {
+          "resource": "repo://src/workshop/directory.ts#L79-L110",
+          "version": "repo-lines-v1:sha256:4e2b63e5fab1e0a81687bb50a9a3d338c36ad227c41da6795348c9de2d5acc7c:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYxOGM2NzRiYTc2N2UzNWJkOGNjMTk2MDU2Y2U2YjI0NWZkYzE0NzdkNWRkYWQwNjAyNTg1NjNlNGI3MmIwMDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjliNjJmNjBkODU5MGE1NzljZjQ2ZjhkNjczNzhjNGM1NzJiOTYyY2VjY2RiOTBjN2E1ZjdiNDJiOTYwNzgyYTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc5MTczMmNhOGIwMzg5NWQxYjhiMTM3M2EwY2NhOWNlOTA2MTVmMTc3NjRmYzJiMDYzMWUzZjNkYmY0NWE0ODciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA1MjBmNWVhMDdiMDYxMmY1NDlmMGE4MTM0YzM1YjQwYTUzMmNkMjk1NjMyOGIwNGJkNDU4MzYzZjI3MzFjOTEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_05e0ee5c715b4026943f5aecc25be336",
+      "statement": "Source reuse requires a matching resolved path, source name and known object.",
+      "evidence": [
+        {
+          "resource": "repo://src/catalog/publications.ts#L81-L95",
+          "version": "repo-lines-v1:sha256:26e203917bcaef83128c3a7aa1946567b9fe84e2a7cd87536b04825eb2eeb57d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFmYjM1ODUwMWM0MDA5MGM0ZjQ4OGFlODVkNjU5YTQwMTYzNjJlYWI1NWNkNjNhY2E2MjYxOTEwZTQ1YzY3YTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM5NjgxMjM0YjBlZDQ2ZTRmZDBmNTU2N2Y5NWM1MWIwZjkyYjkzMThkYjY5ZGMyMzhlMWZmYjZmYzUxNmRlYzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJlNjE3Zjg5MDE0ZDA3ZTM4YjBlZGNmYWMyZjViODJkNWIxYjY2ZWZjNTIyMDNhYmYwZTFkZDBmZjNmYzJjMTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZkODc5NmJlZjNlNjMzZTdkMjRkZGZiYTVhOGIwYmJjZDQ0NWUyYWNjNGNhMjk4MWJjMDMwZDkxYmE5MTc3Y2MifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7867597f40264c49aec0680db9ff4df0",
+      "statement": "Partial gallery recovery can reuse verified pages for a retained source and revision, while nontransient reads invalidate the publication.",
+      "evidence": [
+        {
+          "resource": "repo://src/app/runtime.ts#L122-L144",
+          "version": "repo-lines-v1:sha256:4fdaec6899522444d548dc1f17e14426bdee7700c1877cda09a064ac59a5c03c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdmYjNlNmIxMGY2MjI1M2Y0NGYxNzM1ZjVjY2ZiNjQ3ZDhlMzkwYzQ0ZDljZjBkNWM0MDFlZTFiMDllN2QwMDQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRiNzQ0Yzc3ZmJkNWVmNmRjYWFhZDliOTU4NDRhNTY5NjA5YjM4ZWUzMzYyZjU0YTI4MjdiMGFkZTU2YWEzY2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdmOWM4N2ViMGQxNmUwZjQzN2VjNzc1YTM2ODAxOGQwMzgyODkwMTI4ODY5YzA5ZGFjMmUwNTE4YjFkOWQwZjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE0ZDI0MGQyOWIzODA2ZTMzZmMzNzczNDY0MmJjMzAyY2FmZmZlYmZkOTY5MjM5YjM1YzA1MTliMGFiMGU5N2QifQ"
+        },
+        {
+          "resource": "repo://src/app/runtime.ts#L175-L185",
+          "version": "repo-lines-v1:sha256:1bcd67848c0f82c9733ec2b0ce52f66ca07126dff1706f5a8a96851fd2129c49:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZiNjNlOTY1YjVhMjc4NDk5NDhhZjNjZjRiYzlkNmYzZmNjMWI5ZWM4YzA2OTYwNzlmYmI4NDQzZTJhZTdkNTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYyMGVkYWFmNTBkY2YzNjg3M2JjYTgyNWM5MWJlMjI3N2M2NWIyMDAyYWY1N2Q0ZTg4ODFhMzgwNzFkMDEyZGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA4Y2Q4MmEwOTk1MTEwZjE0YmUyZDg5MDljODM5YjY0NmRkMWE3MDU5NTg1NzJjNmU4NDUwODg4NjdhM2Q1NTgifQ"
+        },
+        {
+          "resource": "repo://src/app/runtime.ts#L81-L110",
+          "version": "repo-lines-v1:sha256:e0768ab255bbaec0019c61c6093b0a710e9f5c94379dc0afef0cc5978f4f02b5:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzNzM0MDUxN2ViZmQ3YTQ2NGQwNGU4NTk1MjU0MjJkZWMyOTUzOTMzMzM1YTVkZjZjMWY2MGY4MWMzMjkzYzkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZlMzc1OTE3MmQ2NGFlNWQyMTFhZTU0MzVhZjNjYjM4NDJkNmNkZTAyNGI3NmU2OTkwZDNkOWQ3Mjk2ZDcwNDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYwNWNiNmFjOThkNjhiY2IwYjE4YWUzNjljM2NkNzAwODIyMDAyMjkwOTU4ZmFjNzY0NDc5MDZiOGE2YTI3MjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRiMDY2OWE5OGJjY2MxZDY5MTZlNTFiY2UyZjJmYzc1MTA4OTNkZmEwYTllOTIwZWI0ZDE2YmI1MDEyMTliZWMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_13959e360ae34f5a8747a7fa2b20218f",
+      "statement": "A source-less lookup may skip an unavailable publisher initially but cannot fall through after a match fails to load scenes.",
+      "evidence": [
+        {
+          "resource": "repo://src/app/runtime.ts#L197-L239",
+          "version": "repo-lines-v1:sha256:ec50aa2cbe0fbaa40d0af8119c7a4f34c2385d6dcf7199ffe5f694a0ffa76ce3:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEwMjI4OTFhYzBlNmQyY2UyYjkzN2JiYmEzMWQ3OTBhNDJiM2Y1MTAwZmE5NTVlOTdkN2FlYTBkM2E4NGU4MjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3ZTZiMDI0YTM3MzJiNjhmZWIyNDZiZDlhYzM2YzMwMzVhOTYxMWY4YzM3YzZhZTYyNWYzYmQ4MTM2NTM2NmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgzYjhlMGU2NjU5YTlmYmExYTUxNjY4MDRmMGE5MGI4MWIwY2I5ODk5ZTU5YzkxNmNhOTE3ZTg5N2MzNWE3YTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJhN2Q2NzVmMDU5YzhjOGQ2MGE4NmY1MmE1MDNjODk1ZWM3ZTk0OTI5YTc0MTVmOWZjN2VmZTEyNTk4OTg0ZWUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c64a76694541430c803e7c83dfc343c4",
+      "statement": "Album filtering applies separate alternative tag groups per query layer and namespaces custom tags by source.",
+      "evidence": [
+        {
+          "resource": "repo://src/workshop/query.ts#L118-L150",
+          "version": "repo-lines-v1:sha256:737118aadefac8bcd5e1329ffe5b8db5a92d5109d0e1db0fd3154a2f11d93357:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkxZjUwOGYwZTg3NjA0ZGFhNDBmM2E2MDcwODczNGE5YzIzNTJmNTRiZWY0YTE3NTZmOGQ0MmU0ODJmZjA5YTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjliNjJmNjBkODU5MGE1NzljZjQ2ZjhkNjczNzhjNGM1NzJiOTYyY2VjY2RiOTBjN2E1ZjdiNDJiOTYwNzgyYTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI4ZmZjMGEzNzk0ODE3ZjczYWQ4MTU2NDE1ODlmZTE0NDYxYWY3YjExNjEyODg5Y2IwM2VmODE5M2MwY2YzMTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgwNzY2MDk2MzRiYzFmYTc5MjAzMWQ1OTY5MzkxZGFhM2FmZTg2MDg0YWI4MDgyZWJhZDVkMTcwYjk1YmVjMTcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4ff579a84b7f4f1aad5de35b624f7a02",
+      "statement": "A partial read of the same publication retains known CID conflicts, and hidden duplicates can block edition offers.",
+      "evidence": [
+        {
+          "resource": "repo://src/app/runtime.ts#L145-L152",
+          "version": "repo-lines-v1:sha256:d65a28c6c5f6b3a1f13ee88672f5d31a399bc538b26e14c051d607e8fa308ab3:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjAyYTMyN2FmODUwMjk5MzhkZGFhMmZhZjU5YTYwYmQ4ZjIxNDJlY2Q0Njc5ZTcxYzgxMjk1MzhhNDAyZThmNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWI2MmY2MGQ4NTkwYTU3OWNmNDZmOGQ2NzM3OGM0YzU3MmI5NjJjZWNjZGI5MGM3YTVmN2I0MmI5NjA3ODJhNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzg3NjZiOTc1ZjQzODEzZDM4YTE2YTRkNTg3NmU5NmJmMjViOTllNDUyMTNkYWRmZTMzYzQ2NmM5MWVlNzA2ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWU1NmY2MGZlYTEzY2JmNmNhNzgzZDUxNDFlZjExYWE1NDA1YTQyYTAyMTEyODU4YWJjNDlhZGZiMzczMTI4MyJ9"
+        },
+        {
+          "resource": "repo://src/app/runtime.ts#L179-L185",
+          "version": "repo-lines-v1:sha256:61bfc0d98928fb9a11fb2b75338a16c12efd783f9ed20248e5fae11a65d52323:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjkwNjNlYzAwYjE3OTFiZTZlMmMyZTgzODRiYzE0MzYzZmU1Mzg4YmVhODcxZjZlZTJiOWQxNjAyMTVlMGZkNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNmI2M2U5NjViNWEyNzg0OTk0OGFmM2NmNGJjOWQ2ZjNmY2MxYjllYzhjMDY5NjA3OWZiYjg0NDNlMmFlN2Q1OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmUwYTk5MDUyMGNkNTI3MzAxZjg2ODg2NTAyMTFmY2Q2MDYxYWZmMDBmM2MxZWNhM2Y1ZjU0ODVhMjk0NjU0NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDhjZDgyYTA5OTUxMTBmMTRiZTJkODkwOWM4MzliNjQ2ZGQxYTcwNTk1ODU3MmM2ZTg0NTA4ODg2N2EzZDU1OCJ9"
+        },
+        {
+          "resource": "repo://tests/media/gallery-editions.spec.ts#L194-L220",
+          "version": "repo-lines-v1:sha256:1e47ca0141e2c56cc5c1686caf439675ccba3e618d8f9779bda87f057bb8072a:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZkMzQ1YTMyMzczYjBlNWM2ODBlODUxOWQ1YWMyZDBkNzJmZTRiM2YxMTYxNGM3ZmIxMDc0NzE1ZTQ4MGQ1ZjgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNlZjAwZjAxY2Q0YjlhOWJkOGI0MGY2ZDk2ZWQ5ZTViMWFjYWZiYmJlNTdiODU5NjFhMDE1NWY2NTE3NzZmNjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJjZDBkYmZiZmQyYWU0N2M0ZDc2MzQ0NTBhNDc2NGY2NGJmMjMzZmNmN2QyY2UzZTE5ZTk4ODc2ZWI5NGM2OTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFlMzk4OTUxYzg5ODBiMmRhZWJhZmEwMWU5ZDc4NGM4MmQ4NTZiYTdiMjFkYTRlMmVhZjc5N2E0MzBlYjkwOGYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_0db08e6415ba4b5baccf9037d7060d80",
+      "statement": "A watchlist replacement rechecks the old row and version before updating in place, using Web Locks when available.",
+      "evidence": [
+        {
+          "resource": "repo://src/records/storage.ts#L519-L565",
+          "version": "repo-lines-v1:sha256:8065c65048ad4a1d80262f38039ddde3f4493a28c132f6edcfd16adeca6ba40a:eyJzZWxlY3RlZExpbmVDb3VudCI6NDcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMxMjE2NmZjNmJjNGQ0YmRhZDZiMzIwYjUxNDcxYTM5NDgxNTcyYjU1YzhiOTY3NmVkMjJiY2Q5MDIwODBhNjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY4OWJkZTYzNGJjNDc3YzUxZjQzYTlkMzQyYTE4OTA1MzU3M2JmNzM3YjM3NDdlZTM1MmY5MjRjZDNjZmZhMTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUwMmNjZDQzZWQyYmQ0ZjIyMzYzN2Q2ZTI4MjdkYzdmZDE0ZThhYjM3ZTM0NjJjNWJmMWM4NWZjNGIzOTQ2Y2UiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBhYTY0ZTkyMWNjMDU2MzA3NGE3MGFiNWI4ZjY0ZGQ2ZDRkMmFkNTdlY2M0Njk0MWNmNGI5MGEwYzY2NjFlZjMifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-29T07:07:36.168Z"
+  }
+}

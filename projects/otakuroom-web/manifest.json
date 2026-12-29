@@ -3,10 +3,11 @@
     ".agents",
     ".codex",
     ".cursor",
-    "docs/agents"
+    "docs/agents",
+    "openwiki"
   ],
   "files": [
-    "AGENTS.md",
-    "AGENTS.zh-CN.md"
+    "AGENTS.zh-CN.md",
+    "AGENTS.md"
   ]
 }

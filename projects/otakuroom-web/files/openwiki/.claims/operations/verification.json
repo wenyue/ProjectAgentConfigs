@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:af4bec92c6b77fd9454701c89ae882bcac06e6db10fff9868284437dfc11beb9",
+  "claims": [
+    {
+      "id": "claim_34098222fd1045bf8105f24c2c9347c1",
+      "statement": "CI verifies the renderer archive and lockfile URL before its frozen install.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/app-ci.yml#L14-L23",
+          "version": "repo-lines-v1:sha256:2a1297a320b072e4782550570871faf88eb1b40714363202f250d969ee73fbef:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRkYzk3MGU3YmQ2NGZlMzEwMDExYzFjZDFkZTFjOWE1ZjM1ODZmMWRkNDk4YmI4ODZhMmU0YTE4OWVmMTcyMDIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM4MzAyODQ0YWY5ODg5Y2Q2OWNhNTNkYTZkYjBkMWYxMmQyNWM1ZDQxOTQzODM1Yzg4OGUwOWE0MTA0MmU2MjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY2NjkyNDk0ODcxOGE1ZWI3ZWFjZjE5YWZmODA5NWE1ZWIwNDI3ODUwMTQ1MjVjNjNlYmM4NGQ2MmU3M2U5MTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAzNDJiNGYzMWI5NTExMTJlMDAzNDYwOGMxMjNlNGU2MGRiMDY4Zjg1MzMwNDFkMDQ1NmRkYzAyN2Q2M2U0ZmQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c378097fb5bc4dda9ee6c0938b433e65",
+      "statement": "The ordinary build checks generated schema output and precedes the production build that replaces dist.",
+      "evidence": [
+        {
+          "resource": "repo://docs/architecture.md#L195-L200",
+          "version": "repo-lines-v1:sha256:23bb16b87b17804196e03d98b7957991df6c529ae46cc43d08cb971633a25719:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTY3YTA4NDcyNTJlM2QxY2JhOTFjNTgzMjA0ZDFjOTkxZDBkNjJjMzc4YjEwNjI4ZDM1NGRhYTMyZjk5ZjEzOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmU1YjI4MGQ0MjFkYmVkZWQ5NmNkZWYzNDc1YzNmNDZkN2Y2YzA4MGIxNjdkNTU5MDUxYjkxZGYyNTUxMTE4OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjQxNzE2NmJhZmE0NTc0ZTEwNjE3YjI3ODc1NWY2MmVmOGIyOGMyNmU1ODRmNjFhMWEzNTRlMTU2MWQxODFjOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmJlY2ZmZmVkNGQ4MzBlYzYwMjVhZjZlN2M0N2NiODg4ZThlYTYwNWU3YjkyNTE3NTUxOTBiOGZhNDYzMGU1ZiJ9"
+        },
+        {
+          "resource": "repo://package.json#L10-L20",
+          "version": "repo-lines-v1:sha256:90af69c82ba9e68c0fe7d05838451ba4b94c22b37f44b9979cd14a1e45ff0cb0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0ODMzZDU5NDljMDNhNDBjYTk1MjQ5MTYxMGE2NjU5NjQ0YjNhYTQ2NjM2MmY3OTkwMjBkYmYxOTgxNTQ3ZGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM3MjFjYWRkYjU5ZTJkZmM4OTQ5OTk0NzcxYTI2MTdmZTMzMDViZTNhMmRiNGVmMGRjNzU3NGVlYThlZDhjNTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYxYjU5YjllMDE1NjZhNzJlMTg5OWNkZDk2Y2Y2ZWE0ZDMxMTkzNTczZTI2YzVjYjk1NTNhNGEzMzBjYTYzMTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRhMjc2MzM2MWQ1MmYwM2VhOWUzMjY0OWNkMWFhODExNGJmMjEyYTBkZDk0NzBkNjMyMDBhODkwNDRkZjJlNWUifQ"
+        },
+        {
+          "resource": "repo://src/content/schema/README.md#L41-L44",
+          "version": "repo-lines-v1:sha256:5db38dad549162bf2ba6606b7a96620ba4688fb70e248de06f330cb37ea893f0:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2QzNmE3YjE2MGY1NWYwZWRkYjFlNjg0ZTk4ZjEzNWUyZGY3N2ExOGUzMDRlYTU0NzQ0NjdiN2Q4Mzc5MDBjNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDVkMzRjNDdjZDA1ODJiMGVhZTVmNDUwZDM5ZjkxZTU2M2UwYWU2M2NmNzVkNzU3YWRhN2ExMmVjNDBlZWIwNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGUwNjZlY2Q4NGIyMDBkODk0ZmE4ODZlN2QxZDMyOTM5ZDNiZTExZjdjZWU1ZDcwYjZjMzkwYWFmM2NjMTJjMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f93788d3858f49fb99def5ececb3c0b7",
+      "statement": "Media and network tests use synthetic accounts and local peers, limiting their coverage of live services.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/app-ci.yml#L28-L44",
+          "version": "repo-lines-v1:sha256:1a0a814a009a89239e3b6e360b0fb590166ae249e431f1058ef881332fe86c5d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJlN2QyNDE4MzQzMTJkM2NlYzgyMmFkZGM2MzY4ZWY1ODRiZjE3NzQ4NDg1ODdmMzZhMjhiNTQzNDIzYWUzYzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFlYTA4OTlkZTBmZmY1NWM1ZTU5M2ZiOTBkM2VkMDdiNWM4MzI0OGIzYTEwMGJjZjAxNWFkNmJiYmZlNjFkZjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNmMjQ0M2MzZTE1MzBlMWFkN2YxMDcxMzFjZTNkNmViOTUxYjM4ODAwYjAzZjFlODg4ODQ3YTA3ODUyYTBkM2IiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIzNmJiNGYxYTI2MTQ5NGUyNWQxMzE3OTc5ZTkzZWFkMzgzOWY4YjExYjVkNTM4ZGY0ZmE1YzUzZDY5ZDhkYmIifQ"
+        },
+        {
+          "resource": "repo://docs/architecture.md#L202-L217",
+          "version": "repo-lines-v1:sha256:ac3ac4c070f84ee0eba948c3bcff7bdaef20d5d2a63cf2b22ff473176036b29e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRhMDU3OWEwYTFjNzg5MzIyZGU5NTk4NjZhZTNlYWFkYWQ5Y2U0OGM0MTUzMjljNDE3YWFkODQ3NmQ1ZjYzMmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZlZDY2NmY2OWM1NGJmMTU3OTFhNjhlZGE1ZWFjZGVjMmFjNmJiOWY0Zjc3YzgwNjBhYjY2YmU5MDJlY2FiYWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI3NTE0ZjJjMTc0MmQwMWFmMTdiNDBlZTA1OTNkNzU4NWQyNGIyOTdmZGZlMDA0M2FlNGZkZDdlYzVkNmZjYTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ad5799cc31c9499eae288e779dd6c2f8",
+      "statement": "The production build and artifact tests exercise the reader and service worker before Pages preparation.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/app-ci.yml#L45-L58",
+          "version": "repo-lines-v1:sha256:c04cf32a3a186bf084e43d515a34c25b691d33507b5e283ee1b63c7ff5d4fce9:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUwZDRkZDUzZTgzOTU0MGVlZWMyNWM2MGIwNzdmNjdmOTRkM2U2YWIyOTgxNmJhYTI3MmI5NTIzMjAzNTM5ZTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzODQ0NWY1MTZlYjkwZDg1OTU2NGRkYzk3Yjg5MjlmZjZkMzFlOGJhNjM5MmNhMGI5ZmVlOTFmNmYzZTMzMmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhjYTMyNWYyZWM4ZTZkNjNlMmVhZmQxYzdhMDYxNjFjMTlmZDc2NTMxZWMyNDY3ZDlhMTQ3ZTMyMWRjNmMxMWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI5YTZhZWY5NDJmZTgyOTYzMjI2Yzk3MGZhODMxYjQzOWE4OWQ0ZTAxZDU2NjQ5OWQzN2IwZWE4ZDU5MDY2YjkifQ"
+        },
+        {
+          "resource": "repo://docs/architecture.md#L209-L210",
+          "version": "repo-lines-v1:sha256:63d50bbeaf7115064354408187eaef54ba35ae16553f8b770911111b4a61cb92:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTIzODZiMTBkYjZhM2Q3NGMzOGU3NDI4YWQ3ZjZhOWEwMGVhNzZhMzRhZjMwZjRiYzU0ODk4NzU3YzFlYmMyYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTA4NzlhYjc4NGQwMGMyMmFlZjVjNGVhYTUyODExMjAzZDE4YzU1YWEzMjgyZTMwZDQ5Y2E3Mzk4MzBjOGVmNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmI4YjVkMmNhODk4OTJmNzlhYjM1MzAyYzNiYzkwNTUxMjlkZmVmYjkzYjQ0NDdhYTQ1MmJkNjEyOWVlYzc3MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTRlMmJmZDI4OGUwMzY2MzljZTFlMWJjZjQ4MzUxNzZkNjQzMDQ0ZjNhNmNmMDQ2NzNmNjA3Y2UwN2Q3ODgwZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d4eb66d1feae40d4a892e24321e15c54",
+      "statement": "Pages preparation preserves tested files and binds the resulting inventory to a specific commit.",
+      "evidence": [
+        {
+          "resource": "repo://scripts/prepare-pages.mjs#L71-L97",
+          "version": "repo-lines-v1:sha256:a3c99ef71b3b93af803ea1570580cfe687fb688519bfcfc405bfc9133269d97e:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkyYmEzMmUwNWQ2MDlkMGRiODdlOTcwMzgxYjZmZTNiNjQ3MDVhN2ZhYzY5NTIxMzEzNWY0M2UzYTVlMzMxNzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2YjY5MzNmNDFiZjBjZTE4ODViNjZlZjliYjA1M2VmZDI5Zjk4ZGRkYmIyNTk0NGUwY2JhZmZhOWFhOWViMjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQzMTdiMTA4YjZhYzlmZDgzZjQ1NzVmZmRkN2Y4MTk4ZTEyYTlkMTZiMGI0Y2RlZWVkNWJmNjRmZTgzMTI1YmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQwOWEzZTc5NmQzZDExZjQ3MTQ5ZDVjM2UwMGZkNjBiMzUzMjE1ZWIzODY4NDZlZjUyOTEwNjQyOTAxNTJlZTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3eb1c48d516d43e2aa117a0a8cd5d3a7",
+      "statement": "Canonical main pushes transfer a commit-specific artifact to a separate verification and publish job.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/app-ci.yml#L59-L77",
+          "version": "repo-lines-v1:sha256:decf055e4bdcea9beba2ebc0428a95e73d3e2049d091373027b3555b8212aa0c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQzMmIzOWQ0OTRjM2RhY2ZkYjExNDI2NWEwOWViODUzZDQyMGUzODVmMTlmZDA0MjljYTM4MzJmYTM5YTYyZDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM5YWI3ODJiYTU2YTM0YzI1Y2UxMjViNzhiYzhjN2Y0MmQxNGIwZDE1YmMxMjM3MWY1YTFhZTFlNDdmYjMwYjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ5YTFiYjU3ZTVlM2Q2OTM4ZmIwNDRkNTliZjI3ZmQyMjA1MjM1ZmJhOGQzOTZjYjZhMGJlNTM4MjY2ZGRhMDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAwMjY4MmYzM2Q2NjllYzM0NzRlZjQ2ODg5NGVlZGY4MTZmMjZiOTQ3MTMwOTllNzRhZDMyMTFlMzA3NDE5MWEifQ"
+        },
+        {
+          "resource": "repo://.github/workflows/app-ci.yml#L86-L95",
+          "version": "repo-lines-v1:sha256:709a08d1c930b00936a56fef10c2f740416e3ff0fec2f1c3aa8fe349ac039aad:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjNjExNWMzOGQ4NDAwODNmN2I2YzI3MTUxYTNkZTJiYjg4YjgzZTI1M2VlNDU0MzM3YjU5YTU1MjZlYzRjYmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc0MWU5NTYyYjhiMWM3YTIxMDAwMGJkNmM1Zjg5MTMyNDhkMWM2MGU1ZmMxODc2OGEzZTM5NGMyYjczODRjOGUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU5ZjVkYTFkNTBjZThkOGU4ZjUxMjZmOTMzYjFlOTgxNzg1Zjc4YjkyNmZlMmY0OWE0ZTA3OWNlZDA4YzhlNjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUzYjlkM2EyNDhkY2I4ZjU1ODgxOGU3NGIzZDY1NmQxMTZkODgxNTc1NThiODg4ZWQ4ZWJhYjNhODI1MGE4MTAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b0c4d6080c4d4cc083b3471b60e5b0cf",
+      "statement": "The publish job skips a superseded commit successfully if either main comparison fails.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/app-ci.yml#L109-L126",
+          "version": "repo-lines-v1:sha256:37ec13aa9cb21ddea44c110013627e4b55ff152ef4447e2acc0121d8cfea163d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBjMWI4NzhiOTRlODU1NGRiODlmZjY0NTc2MWQ3OTg5ZGIxYmRiYjVjMWRiZWJlY2UyMDlkMzNlNmEzMzFjODgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMxMTJiZTY3Njc5Y2RmZDMzODRlMTY1NjJlMjZlYmQ3ODlhYzhmZGIxZmU0MWQ5NWVkZWM4ZjFmYzEyZmI5YTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAyYmRiOWE3ODhmNDNkNjU0ZTNmZDY4NWU3ZDQ5MGFiN2VkMzU1MzNhOWY3ODE0NTdlNTU1NGNkZjA3MTE2MmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-29T07:07:36.168Z"
+  }
+}
