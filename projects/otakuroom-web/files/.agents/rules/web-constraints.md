@@ -4,7 +4,13 @@
 
 Web is a static, read-only client for published content. For a shared feature, establish the App's observable behavior from current authorized evidence and trace the corresponding Web path through the [maintainer guide](../../docs/architecture.md), implementation and tests. Flag material gaps before relying on an assumption of parity. Public builds must remain independent of private checkouts.
 
-Keep the Web experience and implementation no more complex than the App equivalent. Simplify for browser and maintenance costs where accepted behavior permits. Reuse existing owners and browser capabilities before introducing a layer or service. Preserve explicit Web differences, authorization and recovery guarantees. Omit compatibility layers solely for previous Web users. Current App links, shared protocols and safeguards for outstanding transactions remain live contracts.
+Set the user-visible parity target and acceptable differences first, design architecture and interfaces second, and implement last. Match user intent, outcomes and safety boundaries; adapt browser interaction instead of mechanically copying pixels or native implementation.
+
+Keep the Web experience and implementation no more complex than the App equivalent. Avoid extra interaction steps or abstractions that add no useful behavior. Simplify for browser and maintenance costs where accepted behavior permits. Reuse existing owners and browser capabilities before introducing a layer or service. Preserve explicit Web differences, authorization and recovery guarantees. Omit compatibility layers solely for previous Web users. Current App links, shared protocols and safeguards for outstanding transactions remain live contracts.
+
+Have a non-author independently review material designs before implementation. Establish resource budgets in the design: bound memory and cache lifetime, downloads, CPU and rendering, and concurrency; design cancellation and failure recovery within those limits. Necessary unit and integration tests are evidence of behavior, not the definition of parity.
+
+Record each settled divergence and its reason in the single public parity document, `docs/app-parity.md`, and at the nearest relevant Web code boundary. If no corresponding feature exists, use the adjacent existing capability entry rather than creating a stub. Public rules, documentation, code comments, PRs and test material describe observable App behavior and approved public contracts, not private App implementation. Keep private evidence separate; do not disclose the App's private files, source code, classes or functions, internal architecture, protocols, algorithms, data structures, internal revisions or links.
 
 ## Keep work and authority scoped
 
