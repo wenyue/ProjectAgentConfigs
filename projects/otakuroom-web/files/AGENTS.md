@@ -1,5 +1,9 @@
 # OtakuRoom Web agent entry
 
+## AI-maintained project
+
+This project is AI-maintained. Load and apply `smartkit:rule-ai-maintained-project` before the first task decision.
+
 ## Project rules
 
 Apply SmartKit plugin Rules for shared precedence. Keep project Rule policy in the files listed below.
