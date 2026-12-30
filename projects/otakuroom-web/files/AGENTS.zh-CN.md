@@ -1,5 +1,9 @@
 # OtakuRoom Web Agent 入口
 
+## AI 维护项目
+
+此项目由 AI 维护。在作出第一项任务决策前，加载并应用 `smartkit:rule-ai-maintained-project`。
+
 ## 项目规则
 
 通用优先级遵循 SmartKit 插件规则。项目规则的具体要求保存在下列文件中。
