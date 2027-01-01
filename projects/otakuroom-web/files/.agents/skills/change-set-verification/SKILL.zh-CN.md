@@ -28,12 +28,18 @@ description: 在实施任务首次编辑前记录基线并指导定向检查，�
 | 检查面 | 负责方支持的流程及选择时机 |
 | --- | --- |
 | 单元/状态、协议、发行元数据 | `corepack pnpm exec vitest run <actual-owned-test-path>` 用于所选单元测试文件；`corepack pnpm test` 用于完整声明的单元/发行集合；`corepack pnpm test:proto-sync` 用于 schema/协议和同步影响。 |
-| 公共构建和 UI | `corepack pnpm build`，随后 `corepack pnpm test:browser`；对于普通构建后的归属明确的 UI 用例，使用 `corepack pnpm exec playwright test <actual-spec-path> --grep '<actual-test-title>'`。使用配置的隔离预览（loopback:4173）并保护其他负责方的进程。 |
-| 阅读器、已签名目录、合成扣费、媒体 | `corepack pnpm exec playwright test --config tests/media/playwright.config.ts <actual-spec-path>`（所需全套时省略选择器）。使用配置的 loopback:4179 fixture、获准的局部 FFmpeg 和支持的 Playwright 浏览器；不使用真实账户、内容、支付或发行方。检查受影响的展示、失败/取消和受保护访问边界。 |
+| 公共构建和 UI | `corepack pnpm build`，随后 `corepack pnpm test:browser`；对于普通构建后的归属明确的 UI 用例，使用 `corepack pnpm exec playwright test <actual-spec-path> --grep '<actual-test-title>'`。使用 Vite preview 预览普通构建的 `dist`，保留原有 CSP。 |
+| 阅读器、已签名目录、合成扣费、媒体 | `corepack pnpm exec playwright test --config tests/media/playwright.config.ts <actual-spec-path>`（所需全套时省略选择器）。使用该套件的 Vite 开发服务 fixture、获准的局部 FFmpeg 和支持的 Playwright 浏览器；不使用真实账户、内容、支付或发行方。检查受影响的展示、失败/取消和受保护访问边界。 |
 | 网络/传输和原生发布 | `corepack pnpm exec playwright test --config tests/network/playwright.config.ts` 和 `corepack pnpm exec playwright test --config tests/native/playwright.config.ts gift-publication.spec.ts`，使用声明的本地 Kubo/隔离测试节点及锁定前置。仅当其覆盖和所需更广检查有依据时选具体归属测试。 |
 | 原生阅读器、发行和 Pages 工件 | 先完成普通构建及其所选浏览器检查，再在适用时运行 `corepack pnpm build:native-production` 和 `corepack pnpm test:native-production`，须具备 [原生阅读器指南](../../../native-scene-codec/README.md) 中锁定的 Dart/源码包及确切获准输入。Pages 工件改动运行 `node --test scripts/prepare-pages.test.mjs` 和 `node scripts/prepare-pages.mjs prepare dist pages-manifest.json <exact-tested-sha>`，限明确允许的局部工件输出范围。这是准备和证据，而非发布。 |
 
-每个所选检查面运行一次；仅在相关字节/影响使证据失效，或前次失败的真实原因已解决后重跑。互相不变更且无端口、输出或选择器冲突的检查可以并发。普通预览/浏览器检查先于生产 codec 构建，因后者会替换 `dist`；保持生成物消费者及变更敏感检查的顺序。绝不复用必需端口上的另一负责方进程，亦不为了通过检查将其停止。
+每个所选检查面运行一次；仅在相关字节/影响使证据失效，或前次失败的真实原因已解决后重跑。互相不变更且无端口、输出或选择器冲突的检查可以并发。保持生成物消费者及变更敏感检查的顺序。同一工作树内串行写入 `dist`，在生产 codec 构建替换该目录前完成所有普通预览和浏览器检查。
+
+运行 Playwright 前，核对所选 fixture 的隔离方式。每个测试监听器都须绑定回环地址，并由操作系统为本次监听动态分配可用端口。网络和原生 fixture 仍按用例独立启动服务。UI 和媒体测试每次执行命令或运行分片时各启动一个独立服务。确认服务属于本次运行，并在实际绑定的地址上通过有时限的 HTTP 就绪检查后，才将该地址的完整 URL 作为 `baseURL` 交给本次运行的 worker 共用。请求检查须精确匹配源，测试 CSP 例外仅放行对应的 WebSocket 源。保留全部断言和 CI 门禁。
+
+按套件和运行隔离结果、报告和跟踪记录，在工作树内按 Vite 实例隔离缓存。不得复用或停止其他运行的预览服务。即使启动失败、超时或取消，也要核实清理有时限且仅涉及本次拥有的资源。确认服务关闭且子进程退出后，才能删除专属临时数据。报告未确认释放的残留，不按端口终止进程。
+
+若当前检出仍依赖固定端口或缺少隔离，停止受影响的检查并向负责方报告缺口。仅缺少前置条件时判为 `inconclusive`。保留实际失败的证据，按下文顺序判定。
 
 4. 在获准的私有任务证据中，记录每个命令、工作目录、选择器、理由、状态、确切完成证据、测试数量、允许的生成输出变化及完整有界输出。核验权威退出状态/计数和相关断言；不完整或中止命令不证明成功。仅针对失败的检查面，将可能已有的失败与可信基线证据比较，不改变 Git 历史或盲目扩大对比。若无法分类，保留证据缺口。隔离测试不能证明真实服务可用性、扣费、媒体权利或实体设备行为。
 5. 重新确认最终 diff/完整性和受保护状态。报告无归属或超范围的变化，而非清理或合并进来。将语义诊断连同确切证据交回实施者；修复后形成相对同一比较点的一致新检查点，并刷新受影响检查。
