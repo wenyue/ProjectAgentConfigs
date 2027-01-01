@@ -9,9 +9,11 @@ description: Apply or assess Web resource fetching, signed catalogs, IPFS, proto
 
 Use the browser's authenticated WSS or WebTransport connections and verified IPFS reads. Pin is an optional peer for block discovery. Preserve normal Bitswap discovery, IPNS validation and CID checks. Do not introduce a public gateway or content proxy. Account connections require the signed Web peer and addresses from the fixed Operation publisher. If missing or invalid, leave accounts unavailable. Never fall back to a native endpoint, HTTP or guest identity.
 
-Use the current verified [Operation](../../../src/network/client.ts) for production policy. A newer signed head immediately suspends the old policy until the new body verifies. Reject lower sequences and conflicting equal sequences in the running client. A failed refresh cannot restore old authority, and late results cannot displace newer policy.
+Use the current verified [Operation](../../../src/network/client.ts) for production policy. A newer signed head immediately suspends the old policy until the new body verifies. Reject lower sequences and conflicting equal sequences in the running client. A failed refresh cannot restore old authority. A stale success cannot replace newer policy, and a stale failure cannot revoke it.
 
 Deployment configuration can only narrow the [permitted catalog](../../../src/catalog/policy.ts). Respect distinct view and add restrictions. Without an approved country provider use the App's `Unknown` behavior. Recheck links, saved rows and caches against current access and the signed publication identity. A CID alone cannot choose an edition. A verified offline listing can support browsing but cannot authorize reading.
+
+Before applying a deferred result governed by policy or reusing it as authorized content, check that its policy generation is still current, even if the CID and permitted sources are unchanged. Verified bytes establish integrity. Permission to use them depends on the signed path, edition and requested action.
 
 ## Bound reads and rendering
 

@@ -12,9 +12,19 @@ Have a non-author independently review material designs before implementation. E
 
 Record each settled divergence and its reason in the single public parity document, `docs/app-parity.md`, and at the nearest relevant Web code boundary. If no corresponding feature exists, use the adjacent existing capability entry rather than creating a stub. Public rules, documentation, code comments, PRs and test material describe observable App behavior and approved public contracts, not private App implementation. Keep private evidence separate; do not disclose the App's private files, source code, classes or functions, internal architecture, protocols, algorithms, data structures, internal revisions or links.
 
+## Trace a Web contract from input to result
+
+When changing or assessing a Web interface, stored value or lifecycle, follow the user action or external input through the registered runtime path to the observable result. Include unchanged callers across affected domains. Check accepted domain decisions and public contracts against the implementation and tests. Resolve material discrepancies before relying on either. A type or fixture alone cannot show that a feature is enabled.
+
+Identify which inputs the caller can trust, when the operation is allowed and how the caller knows it finished. Distinguish deployment limits, facts established by a signed publication, the current selection and work already in flight. Share a decision only where its authority, effects and lifetime hold for each caller. Leave presentation choices with the consuming view.
+
+Validate browser, stored and wire values at runtime before treating them as typed data in TypeScript. Use project terms and distinguish states that require different caller actions. Make each limit's scope and unit clear, such as bytes per read or milliseconds waiting for a lock. Preserve framework signatures and public field names unless their contracts change. Trace generated types and shipped assets to their sources and verify the actual consumers after a change.
+
+These Web requirements supplement `smartkit:rule-code` for code, `smartkit:rule-code-comment` for comments and `smartkit:rule-error-handling` for operation outcomes. Before deciding or reviewing error behavior, apply the complete error handling entry and every reference it requires. Several may apply together, as when a purchase is cancelled after a reservation was saved. Report missing required guidance and pause the affected decision.
+
 ## Keep work and authority scoped
 
-Group related fixes in the authorized task checkout. Do not create a worktree per bug. Check the repository, branch, base and local changes before reuse. Isolate distinct work only within the agreed worktree and branch scope. Preserve unrelated work across checkouts.
+Group related fixes in the authorized task checkout. Do not create a worktree per bug. Check the intended base before reusing a checkout. Isolate distinct work only within the agreed worktree and branch scope.
 
 For maintenance of official `OtakuRoom/Web` source, verify the project owner's existing standing source-merge authorization independently of this public document. Under that authorization, agents may merge an in-scope source PR into `main` without asking the user for individual approval once independent non-implementers have passed both specification and standards review and technical quality review, required verification and CI have passed, the exact official head, base and resulting tree are confirmed, and no blockers remain.
 
