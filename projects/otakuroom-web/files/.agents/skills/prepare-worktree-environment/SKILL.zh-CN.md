@@ -19,7 +19,7 @@ Git 读取设置 `GIT_OPTIONAL_LOCKS=0`，记录 `git rev-parse HEAD HEAD^{tree}
 
 对于仅涉及文档、Agent 指引或配置的任务，选择其实际检查需要的最小环境。在此确切关联根目录核验相关文件及现有工具，包括任何必需文档或配置检查工具的功能可用性。如果这些检查不需要包环境，则不安装：将 Node、pnpm、renderer、浏览器、媒体及其他未选前置记为不需要，并进入最终清点。若配置改动影响构建或运行时，或检查确实需要包依赖，则选择相应准备分支。两种情况均须应用 Git 和影响保护。
 
-对于普通 Web 代码工作或需要包环境的所选检查，确定命令前读取本检出的当前[开发输入](../../../README.md#development)、`package.json`、`pnpm-lock.yaml` 和 [Web 验证](../../../.github/workflows/app-ci.yml)。项目使用 Node 24 与 CI 对齐，并使用 `package.json` 声明的确切 pnpm 版本（目前为 `pnpm@10.31.0`）。
+对于普通 Web 代码工作或需要包环境的所选检查，确定命令前读取本检出的当前[开发输入](../../../README.md#development)、`package.json`、`pnpm-lock.yaml` 和 [Web 验证](../../../.github/workflows/app-ci.yml)。Node 版本与本次修订的 Web 验证工作流保持一致，pnpm 使用 `package.json` 的 `packageManager` 字段声明的确切版本和完整性摘要。
 
 1. 证明安装的 Node/Corepack 和锁定的 pnpm 可在本根目录使用。只有在确认锁定工具无需未经批准的引导安装即可使用后，才运行 `node --version` 和 `corepack pnpm --version`。项目版本变化时遵循已提交的负责方定义，不假定之前的回执仍有效。
 2. 验证锁定的 canvas-renderer 发行版。将清单和锁文件中的确切发行 URL 及完整性与当前 README 摘要和 CI 的 Verify pinned canvas renderer release 步骤比对。已有验证过的归档回执仅可用于确切相同的字节。对现有归档，使用 `printf '%s  %s\n' "$renderer_sha256" "$renderer_archive" | sha256sum --check`，其中传入负责方预期摘要和实际受权归档路径。必须获取时，仅在有该指定来源和私有缓存的明确授权下，使用当前 CI 锁定的 HTTPS 获取及摘要验证流程；缺少权限或不匹配即停止。

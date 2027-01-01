@@ -1,6 +1,6 @@
 ---
 name: verify-web-change
-description: Plan checks before Web edits, verify a change set, or evaluate CI, source PR delivery and Pages publication evidence.
+description: Plan Web checks before edits, verify Agent guidance or code changes, or assess CI, source PR delivery and Pages publication evidence.
 ---
 
 # Verify a Web change
@@ -9,7 +9,13 @@ description: Plan checks before Web edits, verify a change set, or evaluate CI, 
 
 Record the checkout, baseline, existing changes and authorized effects. Trace affected behavior to its callers and tests. For a requested assessment, stay within its scope. Use the [verification matrix](../../../docs/architecture.md#verification) for coverage and [Web validation](../../../.github/workflows/app-ci.yml) for exact setup and order.
 
-- For guidance changes, verify discovery, loading, links and scope. For code, run type checks and affected tests. Exercise the visible result and relevant failure or cancellation path.
+For project guidance, keep the proposed files, their loading paths and the installed configuration distinct.
+
+1. Identify the configuration owner, authoritative source revision and target checkout. Compare each complete candidate with its pre-edit baseline by exact path, operation and content, including mirrors, supporting files and removed paths. Check scope, links and anchors in the final layout. Compare English and Chinese structure, requirements, exceptions and force.
+2. From the supported Web entry, verify required English loads, native discovery and the documented fallback for affected tasks, including cross-domain reviews. Confirm that missing required guidance stops dependent decisions and mirrors remain documentation. Check applicable configuration sync read-only against the owner and revision. Record actual loading and sync evidence separately from static source checks.
+3. For Rule or Skill changes, verify that the owner's checks passed and three independent reviewers who did not author the candidate each returned a pass, one for quality, one for fidelity to the intended change and one for correctness. Bind each pass to the same complete candidate fingerprint. After any revision, renew the checks and all three judgments for that candidate. Report missing evidence as a gap.
+
+- For code, run type checks and affected tests. Exercise the visible result and relevant failure or cancellation path.
 - Use the browser suite for the built preview, media fixtures for reader and billing interactions, network fixtures for transport and tab isolation, and native publication fixtures for signed content. Keep accounts, peers and issuers synthetic and local. Isolated tests cannot establish live billing or device support.
 - For build or release changes, use CI's Node version and pinned package manager. Verify the renderer archive before the frozen install. Preserve [release pins and version synchronization](../../../README.md#development). Run protocol checks and test the ordinary build before the [production codec build](../../../native-scene-codec/README.md) replaces `dist`. Test the native artifact and Pages preparation, including integrity, headers and routing.
 
